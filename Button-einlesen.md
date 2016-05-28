@@ -5,9 +5,7 @@ hier mal noch ein kurz zusammengehacktes beispiel, um einen Pin einzulesen, wenn
 
 	void setup() {
 	  //set Pin as input                
-	  pinMode(T1, INPUT);    
-	  //activate Pullup
-	  digitalWrite(T1, HIGH); 
+	  pinMode(T1, INPUT_PULLUP);    
 	}
 
 	// the loop routine runs over and over again forever:
